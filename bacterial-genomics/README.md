@@ -50,9 +50,9 @@ Follow this quick exercise to practice retrieving genomes, managing files, and s
 Follow this workflow to upload your assembled genomes, perform genome characterisation (sequence typing, serotyping, antimicrobial resistance detection), and merge all outputs into a single results table.
 
 1. Download the training files: right click and select *[Save link as]*:
-    > [assemblies.zip](https://github.com/centre-pathogen-genomics/cpg-training-bioinformatics/raw/refs/heads/main/data/assemblies.zip)    
+    > [assemblies.zip](data/assemblies.zip)    
     
-    > [summary.tsv](https://github.com/centre-pathogen-genomics/cpg-training-bioinformatics/raw/refs/heads/main/data/summary.tsv)
+    > [summary.tsv](data/summary.tsv)
 2. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
 3. Go to the "My Files" page and upload the assembly FASTA files for samples that have passed QC.
 4. Group assembly files by species (check the `summary.tsv` file for species predictions, i.e., the 'kraken_top_species_call' column).
