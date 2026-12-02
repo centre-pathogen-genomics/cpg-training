@@ -6,9 +6,9 @@ Practical training modules developed by the Centre for Pathogen Genomics, Univer
 
 Each module folder is self-contained and includes its own step-by-step instructions alongside training data. Select a module to get started.
 
-### Bioinformatics
 | Module | Platform | Description |
 | :--- | :--- | :--- |
+| **[Introduction to the CPG Portal](cpg-portal-intro)** | [CPG Portal](https://portal.cpg.unimelb.edu.au/) | A simple exercise for first-time CPG Portal users. |
 | **[Bacterial Genomics](bacterial-genomics/)** | [CPG Portal](https://portal.cpg.unimelb.edu.au/) | Downstream bacterial genomic characterisation starting from assembly FASTA files. |
 
 
