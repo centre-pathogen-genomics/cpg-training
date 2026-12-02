@@ -4,7 +4,7 @@ Practical bioinformatics training modules developed by the Centre for Pathogen G
 
 ## Available Modules
 
-Each module folder is self-contained and includes its own step-by-step instructions alongside training data. Select a module above to get started.
+Each module folder is self-contained and includes its own step-by-step instructions alongside training data. Select a module to get started.
 
 | Module | Platform | Description |
 | :--- | :--- | :--- |
