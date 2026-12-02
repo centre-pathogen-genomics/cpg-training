@@ -8,7 +8,7 @@ The CPG Portal was developed by the Centre for Pathogen Genomics, University of 
 ## Access
 
 
-If you are using this resource as part of a CPG training session, you will be assigned a unique training account (example: 'workshop1@​portal.cpg.unimelb.edu.au').
+If you are using this resource as part of a CPG training session, you will be assigned a unique training account.
 
 > ⚠️ **Important: Training accounts and passwords are RESET after the training.** If you would like to continue using the CPG Portal for your own analyses afterward, [sign up](https://portal.cpg.unimelb.edu.au/signup) for a free account.
 
