@@ -1,4 +1,4 @@
-# CPG Training
+# CPG Training Repository
 
 Practical training modules developed by the Centre for Pathogen Genomics, University of Melbourne, Victoria, Australia.
 
