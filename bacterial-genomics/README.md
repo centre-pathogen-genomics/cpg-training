@@ -62,7 +62,7 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 
 <br>
 
-## Tools used in the suggested workflow
+## Tools mentioned
 - [CheckM2](https://github.com/chklovski/CheckM2)
 - [mlst](https://github.com/tseemann/mlst)
 - [abriTAMR](https://github.com/MDU-PHL/abritamr)
