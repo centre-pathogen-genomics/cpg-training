@@ -1,11 +1,12 @@
-# CPG Bioinformatics Training
+# CPG Training
 
-Practical bioinformatics training modules developed by the Centre for Pathogen Genomics, University of Melbourne, Victoria, Australia.
+Practical training modules developed by the Centre for Pathogen Genomics, University of Melbourne, Victoria, Australia.
 
 ## Available Modules
 
 Each module folder is self-contained and includes its own step-by-step instructions alongside training data. Select a module to get started.
 
+### Bioinformatics
 | Module | Platform | Description |
 | :--- | :--- | :--- |
 | **[Bacterial Genomics](bacterial-genomics/)** | [CPG Portal](https://portal.cpg.unimelb.edu.au/) | Downstream bacterial genomic characterisation starting from assembly FASTA files. |
