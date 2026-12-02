@@ -27,21 +27,7 @@ For help or to report issues, visit the [CPG Portal GitHub](https://github.com/c
 <br>
 
 ## 🌱 - Using the CPG Portal for the first time?
-Follow this quick exercise to practice retrieving genomes, managing files, and submitting jobs on the CPG Portal.
-
-1. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
-2. Search for the **`DOWNLOAD GENOME`** tool.
-3. For [ACCESSION], enter `GCA_000005845.2+GCA_000008865.2` to download two *Escherichia coli* genomes.
-    - Optional (Recommended): Enter a descriptive [RUN NAME] when starting a run so you can easily search your runs later.
-4. Click [Submit] to download the genomes.
-5. Save the output files using the [Save to My Files] button. Saved files appear in the "My Files" page.
-6. Search for the **`mlst`** tool.
-7. For [ASSEMBLIES], select the files that were just downloaded and saved.
-    - Optional (Recommended): Enter a descriptive [RUN NAME] when starting a run so you can easily search your runs later.
-8. Click [Submit] to perform Multi-Locus Sequence Typing (MLST) on the assemblies.
-9. Monitor job progress in the "My Runs" page (e.g., COMPLETED, RUNNING, FAILED).
-
-10. Download individual or all files from a completed run or from the "My Files" page to your local computer.
+Check out the [Introduction to CPG Portal](https://github.com/centre-pathogen-genomics/cpg-training/tree/main/cpg-portal-intro) module for a quick exercise to practice retrieving genomes, managing files, and submitting jobs on the CPG Portal.
 
 <br>
 
