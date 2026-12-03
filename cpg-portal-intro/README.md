@@ -10,7 +10,7 @@ If you are using this resource as part of a CPG training session, you will be as
 
 > ⚠️ **Important: Training accounts and passwords are RESET after the training.** If you would like to continue using the CPG Portal for your own analyses afterward, [sign up](https://portal.cpg.unimelb.edu.au/signup) for a free account.
 
-> 👥 **For Laboratories:** We recommend using a single centralised account rather than separate individual accounts so runs and files remain accessible across the team.
+👥 **For Laboratories:** We recommend using a single centralised account rather than separate individual accounts so runs and files remain accessible across the team.
 
 For help or to report issues, visit the [CPG Portal GitHub](https://github.com/centre-pathogen-genomics/cpg-portal).
 
