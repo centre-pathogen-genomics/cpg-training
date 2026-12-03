@@ -10,7 +10,6 @@ In this guide:
 - [Suggested workflow for bacterial genome characterisation](#suggested-workflow-for-bacterial-genome-characterisation)
 - [Tools used in the suggested workflow](#tools-used-in-the-suggested-workflow)
 
-<br>
 
 ## Introducing the CPG Portal
 
@@ -24,12 +23,10 @@ If you are using this resource as part of a CPG training session, you will be as
 
 For help or to report issues, visit the [CPG Portal GitHub](https://github.com/centre-pathogen-genomics/cpg-portal).
 
-<br>
 
 ## Using the CPG Portal for the first time?
 Check out the [Introduction to CPG Portal](https://github.com/centre-pathogen-genomics/cpg-training/tree/main/cpg-portal-intro) module for a quick exercise to practice retrieving genomes, managing files, and submitting jobs on the CPG Portal.
 
-<br>
 
 ## Suggested workflow for bacterial genome characterisation
 
@@ -60,7 +57,6 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 
 13. Check the merged results.
 
-<br>
 
 ## Tools mentioned
 - [CheckM2](https://github.com/chklovski/CheckM2)

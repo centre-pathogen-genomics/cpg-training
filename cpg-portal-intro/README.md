@@ -1,7 +1,6 @@
 # Introducing the CPG Portal
 Developed by the [Centre for Pathogen Genomics](https://biomedicalsciences.unimelb.edu.au/departments/microbiology-Immunology/research/centre-for-pathogen-genomics), the [CPG Portal](https://portal.cpg.unimelb.edu.au/) is a web-based platform that lets you run open source bioinformatics tools without using the command line.
 
-<br>
 
 ## Access
 
@@ -14,7 +13,6 @@ If you are using this resource as part of a CPG training session, you will be as
 
 For help or to report issues, visit the [CPG Portal GitHub](https://github.com/centre-pathogen-genomics/cpg-portal).
 
-<br>
 
 ## Using the CPG Portal for the first time?
 Follow this quick exercise to practice retrieving genomes, managing files, and submitting jobs on the CPG Portal.
@@ -33,6 +31,5 @@ Follow this quick exercise to practice retrieving genomes, managing files, and s
 
 10. Download individual or all files from a completed run or from the "My Files" page to your local computer.
 
-<br>
 
 🎉 Congratulations! You have downloaded bacterial genomes, saved them to your workspace, run a bioinformatics tool, and retrieved your results. All without using the command line!
