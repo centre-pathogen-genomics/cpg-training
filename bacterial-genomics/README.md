@@ -8,7 +8,7 @@ In this guide:
 - [Introducing the CPG Portal](#introducing-the-cpg-portal)
 - [Using the CPG Portal for the first time?](#using-the-cpg-portal-for-the-first-time)
 - [Suggested workflow for bacterial genome characterisation](#suggested-workflow-for-bacterial-genome-characterisation)
-- [Tools used in the suggested workflow](#tools-used-in-the-suggested-workflow)
+- [Tools mentioned](#tools-mentioned)
 
 
 ## Introducing the CPG Portal
