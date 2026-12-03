@@ -16,7 +16,7 @@ For help or to report issues, visit the [CPG Portal GitHub](https://github.com/c
 
 <br>
 
-## 🌱 - Using the CPG Portal for the first time?
+## Using the CPG Portal for the first time?
 Follow this quick exercise to practice retrieving genomes, managing files, and submitting jobs on the CPG Portal.
 
 1. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
