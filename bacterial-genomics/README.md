@@ -43,7 +43,7 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 6. Run **`CheckM2`** on ALL grouped assemblies (you can do this by selecting multiple groups).
 7. Run **`mlst`** on ALL grouped assemblies.
 8. Run **`abriTAMR`** (species-specific, if the species appears in the [SPECIES] drop-down menu).
-9. Run typing/serotyping tools on relevant grouped assemblies, e.g.:
+9. (Depending on Species) Run typing/serotyping tools on relevant grouped assemblies, e.g.:
     - **`Kleborate`** (*Klebsiella*)
     - **`Kaptive`** (*Klebsiella*, *Acinetobacter baumannii*)
     - **`ECTyper`** (*Escherichia coli*)
@@ -63,6 +63,7 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 - [CheckM2](https://github.com/chklovski/CheckM2)
 - [mlst](https://github.com/tseemann/mlst)
 - [abriTAMR](https://github.com/MDU-PHL/abritamr)
+- [Kleborate](https://github.com/klebgenomics/Kleborate)
 - [Kaptive](https://github.com/klebgenomics/Kaptive)
 - [ECTyper](https://github.com/phac-nml/ecoli_serotyping)
 - [Salmonella Typing](https://github.com/MDU-PHL/salmonella_typing)
