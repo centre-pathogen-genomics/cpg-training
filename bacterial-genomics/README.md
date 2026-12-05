@@ -32,31 +32,36 @@ Check out the [Introduction to CPG Portal](https://github.com/centre-pathogen-ge
 
 Follow this workflow to upload your assembled genomes, perform genome characterisation (sequence typing, serotyping, antimicrobial resistance detection), and merge all outputs into a single results table.
 
+### A. Inspecting QC in the summary.tsv file
 1. Download the training files: right click and select *[Save link as]*:
-    > [assemblies.zip](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/assemblies.zip)    
+    > [assemblies.zip](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/assemblies.zip)
     
     > [summary.tsv](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.tsv)
-2. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
-3. Go to the "My Files" page and upload the assembly FASTA files for samples that have passed QC.
-4. Group assembly files by species (check the `summary.tsv` file for species predictions, i.e., the 'kraken_top_species_call' column).
-5. Rename each group with an informative label (e.g., `[Run/Date]_[Species]`).
-6. Run **`CheckM2`** on ALL grouped assemblies (you can do this by selecting multiple groups).
-7. Run **`mlst`** on ALL grouped assemblies.
-8. Run **`abriTAMR`** (species-specific, if the species appears in the [SPECIES] drop-down menu).
-9. (Depending on Species) Run typing/serotyping tools on relevant grouped assemblies, e.g.:
+2. Identify samples that have passed QC.
+
+### B. Analysis on the CPG Portal
+3. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
+4. Go to the "My Files" page and upload the assembly FASTA files for samples that have passed QC.
+5. Group assembly files by species (check the `summary.tsv` file for species predictions, i.e., the 'kraken_top_species_call' column).
+6. Rename each group with an informative label (e.g., `[Run/Date]_[Species]`).
+7. Run **`CheckM2`** on ALL grouped assemblies (you can do this by selecting multiple groups).
+8. Run **`mlst`** on ALL grouped assemblies.
+9. Run **`abriTAMR`** (species-specific, if the species appears in the [SPECIES] drop-down menu).
+10. (If needed, depending on Species) Run typing/serotyping tools on relevant grouped assemblies, e.g.:
     - **`Kleborate`** (*Klebsiella*)
     - **`Kaptive`** (*Klebsiella*, *Acinetobacter baumannii*)
     - **`ECTyper`** (*Escherichia coli*)
     - **`Salmonella Typing`** (*Salmonella*)
     - **`LisSero`** (*Listeria monocytogenes*)
     - **`meningotype`** (*Neisseria meningitidis*)
-10. Download the output files to your local computer.
-11. Clean up the output files or synchronise key column names for subsequent file joining.
-12. Upload the synchronised output files and run **`Combine files`**:
+11. Download the output files to your local computer.
+
+### C. Combining your results
+12. Clean up the output files or synchronise key column names for subsequent file joining.
+13. Upload the synchronised output files and run **`Combine files`**:
     - With **`concat`** mode: To concatenate abriTAMR outputs.
     - With **`join`** mode: To join the sequencing summary table, CheckM2, mlst, and abriTAMR outputs.
-
-13. Check the merged results.
+14. Check the merged results.
 
 
 ## Tools mentioned
