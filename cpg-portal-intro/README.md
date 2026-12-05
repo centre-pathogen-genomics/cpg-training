@@ -30,7 +30,7 @@ Follow these quick exercises to practice retrieving genomes, managing files, and
 
 8. Download individual or all files from a completed run or from the "My Files" page to your local computer.
 
-🎉 Congratulations! You have run a bioinformatics tool and saved your results. All without using the command line!
+🎉 *Congratulations! You have run a bioinformatics tool and saved your results. All without using the command line!*
 
 ### B. Exercise 2:
 1. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
@@ -48,4 +48,4 @@ Follow these quick exercises to practice retrieving genomes, managing files, and
 10. Download individual or all files from a completed run or from the "My Files" page to your local computer.
 
 
-🎉 Congratulations! You have downloaded bacterial genomes, saved them to your workspace, run a bioinformatics tool, and saved your results. All without using the command line!
+🎉 *Congratulations! You have downloaded bacterial genomes, saved them to your workspace, run a bioinformatics tool, and saved your results. All without using the command line!*
