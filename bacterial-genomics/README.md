@@ -25,7 +25,7 @@ For help or to report issues, visit the [CPG Portal GitHub](https://github.com/c
 
 
 ## Using the CPG Portal for the first time?
-Check out the [Introduction to CPG Portal](https://github.com/centre-pathogen-genomics/cpg-training/tree/main/cpg-portal-intro) module for a quick exercise to practice retrieving genomes, managing files, and submitting jobs on the CPG Portal.
+Check out the [Introduction to CPG Portal](https://training.cpg.org.au/cpg-portal-intro) module for a quick exercise to practice retrieving genomes, managing files, and submitting jobs on the CPG Portal.
 
 
 ## Suggested workflow for bacterial genome characterisation
@@ -35,7 +35,7 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 ### A. Inspecting QC in the summary.tsv file
 1. Download the training files: right click and select *[Save link as]*:
     > [assemblies.zip](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/assemblies.zip)
-    
+
     > [summary.xlsx](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.xlsx)
 2. Identify samples that have passed QC.
 
