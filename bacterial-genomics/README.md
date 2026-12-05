@@ -35,7 +35,8 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 ### A. Inspecting QC in the summary.tsv file
 1. Download the training files: right click and select *[Save link as]*:
     > [assemblies.zip](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/assemblies.zip)
-    > [summary.tsv](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.xlsx)
+    
+    > [summary.xlsx](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.xlsx)
 2. Identify samples that have passed QC.
 
 ### B. Analysis on the CPG Portal
