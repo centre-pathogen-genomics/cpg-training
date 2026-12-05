@@ -1,5 +1,5 @@
 # Introducing the CPG Portal
-Developed by the [Centre for Pathogen Genomics](https://biomedicalsciences.unimelb.edu.au/departments/microbiology-Immunology/research/centre-for-pathogen-genomics), the [CPG Portal](https://portal.cpg.unimelb.edu.au/) is a web-based platform that lets you run open source bioinformatics tools without using the command line.
+The [CPG Portal](https://portal.cpg.unimelb.edu.au/) is a web-based platform that lets you run open source bioinformatics tools without using the command line, developed by the [Centre for Pathogen Genomics](https://biomedicalsciences.unimelb.edu.au/departments/microbiology-Immunology/research/centre-for-pathogen-genomics), University of Melbourne, at the Peter Doherty Institute for Infection and Immunity, Victoria, Australia.
 
 
 ## Access

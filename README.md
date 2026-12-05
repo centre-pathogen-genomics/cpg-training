@@ -1,6 +1,6 @@
 # CPG Training Repository
 
-Practical training modules developed by the Centre for Pathogen Genomics, University of Melbourne, Victoria, Australia.
+Practical training modules developed by the Centre for Pathogen Genomics, University of Melbourne, at the Peter Doherty Institute for Infection and Immunity, Victoria, Australia.
 
 ## Available Modules
 
