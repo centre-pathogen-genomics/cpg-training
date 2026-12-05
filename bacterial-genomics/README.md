@@ -51,9 +51,8 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 4. Go to the "My Files" page and upload all the assembly FASTA files.
 5. Check the `summary.xlsx` file to identify the list of species that was sequenced, i.e., the 'kraken_top_species_call' column).
 6. Then check the **`abriTAMR`** species list to see if the species exists in the [SPECIES] drop-down menu.
-    - If the species exists in the menu, group assembly files by species.
-    - If not, group the remaining assembly files together.    
-6. Rename each group with an informative label (e.g., O2026-001_Kpneumo, O2026-001_Other).
+    - If the species exists in the menu, group assembly files by species and give an informative name (e.g., O2026-001_Kpneumo)
+    - If not, group the remaining assembly files together and give an informative name (e.g., O2026-001_Other)
 7. Run **`CheckM2`** on ALL grouped assemblies (you can do this by selecting multiple groups).
 8. Run **`mlst`** on ALL grouped assemblies (you can do this by selecting multiple groups).
 9. Run **`abriTAMR`** (if the species exists in the [SPECIES] drop-down menu, run abriTAMR separately by species).
