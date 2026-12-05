@@ -19,7 +19,7 @@ Follow these quick exercises to practice retrieving genomes, managing files, and
 
 ### A. Exercise 1:
 1. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
-2. Download the training files:
+2. Download the training files (right click and 'Save Link As'):
     > [assembly.fasta](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/cpg-portal-intro/data/assembly.fasta)
 3. Go to the "My Files" page and upload the assembly FASTA file.
 4. Search for the **`mlst`** tool.

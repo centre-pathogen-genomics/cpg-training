@@ -33,7 +33,7 @@ Check out the [Introduction to CPG Portal](https://training.cpg.org.au/cpg-porta
 Follow this workflow to upload your assembled genomes, perform genome characterisation (sequence typing, serotyping, antimicrobial resistance detection), and merge all outputs into a single results table.
 
 ### A. Inspecting QC in the summary.tsv file
-1. Download the training files:
+1. Download the training files (right click and 'Save Link As'):
     > [assemblies.zip](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/assemblies.zip)
 
     > [summary.tsv](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.tsv)
