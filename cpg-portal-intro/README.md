@@ -24,7 +24,7 @@ Follow these quick exercises to practice retrieving genomes, managing files, and
 3. Go to the "My Files" page and upload the assembly FASTA file.
 4. Search for the **`mlst`** tool.
 5. For [ASSEMBLIES], select the file that was just downloaded.
-    - (Recommended): Enter a descriptive [RUN NAME] when starting a run so you can easily search your runs later.
+    - Recommended: Enter a descriptive [RUN NAME] when starting a run so you can easily search your runs later.
 6. Click [Submit] to perform Multi-Locus Sequence Typing (MLST) on the assemblies.
 7. Monitor job progress in the "My Runs" page (e.g., COMPLETED, RUNNING, FAILED).
 
@@ -36,12 +36,12 @@ Follow these quick exercises to practice retrieving genomes, managing files, and
 1. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
 2. Search for the **`DOWNLOAD GENOME`** tool.
 3. For [ACCESSION], enter `GCA_000005845.2+GCA_000008865.2` to download two *Escherichia coli* genomes.
-    - Optional (Recommended): Enter a descriptive [RUN NAME] when starting a run so you can easily search your runs later.
+    - Recommended: Enter a descriptive [RUN NAME] when starting a run so you can easily search your runs later.
 4. Click [Submit] to download the genomes.
 5. Save the output files using the [Save to My Files] button. Saved files appear in the "My Files" page.
 6. Search for the **`mlst`** tool.
 7. For [ASSEMBLIES], select the files that were just downloaded and saved.
-    - (Recommended): Enter a descriptive [RUN NAME] when starting a run so you can easily search your runs later.
+    - Recommended: Enter a descriptive [RUN NAME] when starting a run so you can easily search your runs later.
 8. Click [Submit] to perform Multi-Locus Sequence Typing (MLST) on the assemblies.
 9. Monitor job progress in the "My Runs" page (e.g., COMPLETED, RUNNING, FAILED).
 

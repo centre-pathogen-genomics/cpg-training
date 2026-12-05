@@ -43,7 +43,7 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 3. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
 4. Go to the "My Files" page and upload the assembly FASTA files for samples that have passed QC.
 5. Group assembly files by species (check the `summary.tsv` file for species predictions, i.e., the 'kraken_top_species_call' column).
-6. Rename each group with an informative label (e.g., `[Run/Date]_[Species]`).
+6. Rename each group with an informative label (e.g., `[RunName]_[Species]`).
 7. Run **`CheckM2`** on ALL grouped assemblies (you can do this by selecting multiple groups).
 8. Run **`mlst`** on ALL grouped assemblies.
 9. Run **`abriTAMR`** (species-specific, if the species appears in the [SPECIES] drop-down menu).
