@@ -43,9 +43,9 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 
 ### B. Analysis on the CPG Portal
 
-> Recommended: Enter a descriptive [RUN NAME] when starting a run. I suggest including the following:
-> - Run name and Tool name, e.g., O2026-001_mlst
-> - Species abbreviation (if input was grouped by species), e.g., O2026-001_Abau_abritamr
+**Recommended:** Enter a descriptive [RUN NAME] when starting a run. I suggest including the following:
+- Run name and Tool name, e.g., O2026-001_mlst
+- Species abbreviation (if input was grouped by species), e.g., O2026-001_Abau_abritamr
 
 3. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
 4. Go to the "My Files" page and upload all the assembly FASTA files.
@@ -66,7 +66,7 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
     - **`meningotype`** (*Neisseria meningitidis*)
 11. For each tool, `Download All` output files to your local computer.
 
-### C. Combining your results
+### C. Combining your results per Run
 12. Rename `.txt` files to `.tsv`:
     - abritamr.txt --> abritamr.tsv
     - summary_virulence.txt --> summary_virulence.tsv
@@ -75,17 +75,26 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 
 15. Standardise the key ID column across all MAIN output tables (summary, CheckM2, mlst, and abritamr (AMR)).
     - `summary.tsv`: This is OK - the key ID column is 'sequencing ID'
-    - `mlst.tsv`, `quality_report.tsv`, `abritamr_amr.csv`: Add a new column called 'sequencing ID'. ID in this column should match the ID found in 'sequencing ID' in the `summary.tsv`.
-    - **Tip:** A useful formula to keep only text before the first "_":
+    - `mlst.tsv`, `quality_report.tsv`, `abritamr_amr.csv`: Add a new column called 'sequencing ID'. ID in this column should match the ID found in 'sequencing ID' in the `summary.tsv`. A useful formula to keep only text before the first "_":
     ```
     =TEXTBEFORE(A2, "_")
     ```
 
 16. Run **`Combine files (join mode)`** on all MAIN output tables to join all tables (KEY: "sequencing ID", HOW: "outer"). When the join is done, download the `merged.csv` file and rename as `[RunName]_final_merged.csv` (e.g., O2026-001_final_merged.csv)
-14. Check results in `[RunName]_final_merged.csv`.
-15. Record tool and database versions in `[RunName]_final_merged.csv`.
+17. Check results in `[RunName]_final_merged.csv`.
+18. Record tool and database versions in `[RunName]_final_merged.csv`.
     - Tool version of CheckM2, mlst, abriTAMR (i.e., 'checkm2_version', 'mlst_version', 'abritamr_version')
     - Database version used for mlst and abriTAMR (i.e., 'mlst_db_version', 'amrfinderplus_db_version')
+
+### D. Combining your final merged result with a Master table
+This section is introduced for if you would like to have your data all in one file.
+Ignore this section if this is your first run.
+
+19. To do this, run **`Combine files (concat mode)`**.
+20. For [INPUT_TABLES], first upload your Master table.
+21. Then, upload your `[RunName]_final_merged.csv`.
+
+Columns in the resulting will follow the order found in the first uploaded file.
 
 
 ## Tools mentioned
