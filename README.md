@@ -12,6 +12,6 @@ Each module folder is self-contained and includes its own step-by-step instructi
 | **[Bacterial Genomics](bacterial-genomics/)** | [CPG Portal](https://portal.cpg.unimelb.edu.au/) | Downstream bacterial genomic characterisation starting from assembly FASTA files. |
 
 
-## Contributors
+### Contributors
 
-Mun Hua Tan (Bioinformatics - International Training and Research at the Centre for Pathogen Genomics)
+Mun Hua Tan (Bioinformatics - International Training and Research | Centre for Pathogen Genomics)

@@ -17,9 +17,9 @@ The CPG Portal is a web-based bioinformatics platform that lets you run open sou
 
 If you are using this resource as part of a CPG training session, you will be assigned a unique training account.
 
-> **Important: Training accounts and passwords are RESET after the training.** If you would like to continue using the CPG Portal for your own analyses afterward, [sign up](https://portal.cpg.unimelb.edu.au/signup) for a free account.
+> ⚠️ **Important: Training accounts and passwords are RESET after the training.** If you would like to continue using the CPG Portal for your own analyses afterward, [sign up](https://portal.cpg.unimelb.edu.au/signup) for a free account.
 
-**For Laboratories:** We recommend using a single centralised account rather than separate individual accounts so runs and files remain accessible across the team.
+**For Laboratories:** We recommend using a single centralised account rather than separate individual accounts so jobs/runs and files remain accessible across the team.
 
 For help or to report issues, visit the [CPG Portal GitHub](https://github.com/centre-pathogen-genomics/cpg-portal).
 
@@ -32,7 +32,7 @@ Check out the [Introduction to CPG Portal](https://training.cpg.org.au/cpg-porta
 
 Follow this workflow to upload your assembled genomes, perform genome characterisation (sequence typing, serotyping, antimicrobial resistance detection), and merge all outputs into a single results table.
 
-### A. Inspecting QC in the summary.tsv file
+### A. Inspecting QC in the summary file
 1. Download the training files (right click and 'Save Link As'):
     > [assemblies.zip](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/assemblies.zip)
 
@@ -43,9 +43,9 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 
 ### B. Analysis on the CPG Portal
 
-**Recommended:** Enter a descriptive [RUN NAME] when submitting a run. I suggest including the following:
+**Recommended:** Enter a descriptive [RUN NAME] when submitting a job. I suggest including the following:
 - Sequencing run name and Tool name, e.g., O2026-001_mlst
-- Species abbreviation (if input was grouped by species), e.g., O2026-001_Abau_abritamr
+- Species abbreviation (if input was grouped by species), e.g., O2026-001_abritamr_Abau
 
 3. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
 4. Go to the "My Files" page and upload all the assembly FASTA files.
@@ -88,7 +88,7 @@ This section is for combining the main output tables (summary, CheckM2, mlst, an
     - Database version used for mlst and abriTAMR (i.e., 'mlst_db_version', 'amrfinderplus_db_version')
 
 ### D. Combining your final merged result with a master table (if exists)
-This section is introduced for if you would like to have your data all in one file. Ignore this section if this is your first run.
+This section is introduced for if you would like to have your data all in one file. Ignore this section if this is your first sequencing run.
 
 19. To do this, run **`Combine files (MODE: concat)`**.
 20. First, upload your Master table.
