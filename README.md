@@ -14,4 +14,4 @@ Each module folder is self-contained and includes its own step-by-step instructi
 
 ### Contributors
 
-Mun Hua Tan (Bioinformatics - International Training and Research | Centre for Pathogen Genomics)
+Dr Mun Hua Tan (Bioinformatics - International Training and Research, Centre for Pathogen Genomics)
