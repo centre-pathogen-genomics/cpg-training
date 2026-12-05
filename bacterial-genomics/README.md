@@ -67,28 +67,29 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 11. For each tool, `Download All` output files to your local computer.
 
 ### C. Combining your results per sequencing run
+This section is for combining the main output tables (summary, CheckM2, mlst, and abritamr (AMR)).
+
 12. Rename `.txt` files to `.tsv`:
-    - abritamr.txt --> abritamr.tsv
-    - summary_virulence.txt --> summary_virulence.tsv
+    - `abritamr.txt` --> `abritamr.tsv`
+    - `summary_virulence.txt` --> `summary_virulence.tsv`
 13. Run **`Combine files (concat mode)`** on all `abritamr.tsv` files to concatenate multiple species-specific AMR tables. When the concatenation is done, download the `merged.csv` file and rename as `abritamr_amr.csv`.
 14. Run **`Combine files (concat mode)`** on all `summary_virulence.tsv` files to concatenate multiple species-specific virulence tables. When the concatenation is done, download the `merged.csv` file and rename as `abritamr_virulence.csv`.
 
-15. Standardise the key ID column across all MAIN output tables (summary, CheckM2, mlst, and abritamr (AMR)).
+15. Standardise the key ID column across all main output tables:
     - `summary.tsv`: This is OK - the key ID column is 'sequencing ID'
     - `mlst.tsv`, `quality_report.tsv`, `abritamr_amr.csv`: Add a new column called 'sequencing ID'. ID in this column should match the ID found in 'sequencing ID' in the `summary.tsv`. A useful formula to keep only text before the first "_":
     ```
     =TEXTBEFORE(A2, "_")
     ```
 
-16. Run **`Combine files (join mode)`** on all MAIN output tables to join all tables (KEY: "sequencing ID", HOW: "outer"). When the join is done, download the `merged.csv` file and rename as `[SeqRunName]_final_merged.csv` (e.g., O2026-001_final_merged.csv)
+16. Run **`Combine files (join mode)`** to join all tables (KEY: "sequencing ID", HOW: "outer"). When the join is done, download the `merged.csv` file and rename as `[SeqRunName]_final_merged.csv` (e.g., O2026-001_final_merged.csv)
 17. Check results in `[SeqRunName]_final_merged.csv`.
 18. Record tool and database versions in `[SeqRunName]_final_merged.csv`.
     - Tool version of CheckM2, mlst, abriTAMR (i.e., 'checkm2_version', 'mlst_version', 'abritamr_version')
     - Database version used for mlst and abriTAMR (i.e., 'mlst_db_version', 'amrfinderplus_db_version')
 
 ### D. Combining your final merged result with a master table (if exists)
-This section is introduced for if you would like to have your data all in one file.
-Ignore this section if this is your first run.
+This section is introduced for if you would like to have your data all in one file. Ignore this section if this is your first run.
 
 19. To do this, run **`Combine files (concat mode)`**.
 20. For [INPUT_TABLES], first upload your Master table.
