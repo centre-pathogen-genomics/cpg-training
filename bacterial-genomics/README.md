@@ -37,11 +37,11 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
     > [assemblies.zip](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/assemblies.zip)
 
     > [summary.xlsx](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.xlsx)
-2. Identify samples that have passed QC.
+2. Review QC results in `summary.xlsx`.
 
 ### B. Analysis on the CPG Portal
 3. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
-4. Go to the "My Files" page and upload the assembly FASTA files for samples that have passed QC.
+4. Go to the "My Files" page and upload all the assembly FASTA files.
 5. Group assembly files by species (check the `summary.tsv` file for species predictions, i.e., the 'kraken_top_species_call' column).
 6. Rename each group with an informative label (e.g., `[RunName]_[Species]`).
 7. Run **`CheckM2`** on ALL grouped assemblies (you can do this by selecting multiple groups).
