@@ -27,7 +27,6 @@ Follow these quick exercises to practice retrieving genomes, managing files, and
     - Recommended: Enter a descriptive [RUN NAME] when starting a run so you can easily search your runs later.
 6. Click [Submit] to perform Multi-Locus Sequence Typing (MLST) on the assemblies.
 7. Monitor job progress in the "My Runs" page (e.g., COMPLETED, RUNNING, FAILED).
-
 8. Download individual or all files from a completed run or from the "My Files" page to your local computer.
 
 🎉 *Congratulations! You have run a bioinformatics tool and saved your results. All without using the command line!*
@@ -44,8 +43,6 @@ Follow these quick exercises to practice retrieving genomes, managing files, and
     - Recommended: Enter a descriptive [RUN NAME] when starting a run so you can easily search your runs later.
 8. Click [Submit] to perform Multi-Locus Sequence Typing (MLST) on the assemblies.
 9. Monitor job progress in the "My Runs" page (e.g., COMPLETED, RUNNING, FAILED).
-
 10. Download individual or all files from a completed run or from the "My Files" page to your local computer.
-
 
 🎉 *Congratulations! You have downloaded bacterial genomes, saved them to your workspace, run a bioinformatics tool, and saved your results. All without using the command line!*
