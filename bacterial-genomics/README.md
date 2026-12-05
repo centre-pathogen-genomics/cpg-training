@@ -66,7 +66,7 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
     - **`meningotype`** (*Neisseria meningitidis*)
 11. For each tool, `Download All` output files to your local computer.
 
-### C. Combining your results per Run
+### C. Combining your results per sequencing run
 12. Rename `.txt` files to `.tsv`:
     - abritamr.txt --> abritamr.tsv
     - summary_virulence.txt --> summary_virulence.tsv
@@ -86,7 +86,7 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
     - Tool version of CheckM2, mlst, abriTAMR (i.e., 'checkm2_version', 'mlst_version', 'abritamr_version')
     - Database version used for mlst and abriTAMR (i.e., 'mlst_db_version', 'amrfinderplus_db_version')
 
-### D. Combining your final merged result with a Master table
+### D. Combining your final merged result with a master table (if exists)
 This section is introduced for if you would like to have your data all in one file.
 Ignore this section if this is your first run.
 
@@ -94,7 +94,7 @@ Ignore this section if this is your first run.
 20. For [INPUT_TABLES], first upload your Master table.
 21. Then, upload your `[SeqRunName]_final_merged.csv`.
 
-Columns in the resulting will follow the order found in the first uploaded file.
+**Note:** Columns in the resulting will follow the order found in the first uploaded file.
 
 
 ## Tools mentioned
