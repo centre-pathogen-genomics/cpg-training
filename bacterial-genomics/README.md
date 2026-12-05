@@ -36,32 +36,56 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 1. Download the training files:
     > [assemblies.zip](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/assemblies.zip)
 
+    > [summary.tsv](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.tsv)
+
     > [summary.xlsx](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.xlsx)
 2. Review QC results in `summary.xlsx`.
 
 ### B. Analysis on the CPG Portal
+
+> Recommended: Enter a descriptive [RUN NAME] when starting a run. I suggest including the following:
+> - Run name and Tool name, e.g., O2026-001_mlst
+> - Species abbreviation (if input was grouped by species), e.g., O2026-001_Abau_abritamr
+
 3. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
 4. Go to the "My Files" page and upload all the assembly FASTA files.
-5. Group assembly files by species (check the `summary.tsv` file for species predictions, i.e., the 'kraken_top_species_call' column).
-6. Rename each group with an informative label (e.g., `[RunName]_[Species]`).
+5. Check the `summary.xlsx` file to identify the list of species that was sequenced, i.e., the 'kraken_top_species_call' column).
+6. Then check the **`abriTAMR`** species list to see if the species exists in the [SPECIES] drop-down menu.
+    - If the species exists in the menu, group assembly files by species.
+    - If not, group the remaining assembly files together.    
+6. Rename each group with an informative label (e.g., Run1_Abau, Run1_Kpneumo, Run1_Other).
 7. Run **`CheckM2`** on ALL grouped assemblies (you can do this by selecting multiple groups).
-8. Run **`mlst`** on ALL grouped assemblies.
-9. Run **`abriTAMR`** (species-specific, if the species appears in the [SPECIES] drop-down menu).
-10. (If needed, depending on Species) Run typing/serotyping tools on relevant grouped assemblies, e.g.:
+8. Run **`mlst`** on ALL grouped assemblies (you can do this by selecting multiple groups).
+9. Run **`abriTAMR`** (if the species exists in the [SPECIES] drop-down menu, run abriTAMR separately by species).
+10. (Optional) Run typing/serotyping tools on relevant grouped assemblies, e.g.:
     - **`Kleborate`** (*Klebsiella*)
     - **`Kaptive`** (*Klebsiella*, *Acinetobacter baumannii*)
     - **`ECTyper`** (*Escherichia coli*)
     - **`Salmonella Typing`** (*Salmonella*)
     - **`LisSero`** (*Listeria monocytogenes*)
     - **`meningotype`** (*Neisseria meningitidis*)
-11. Download the output files to your local computer.
+11. For each tool, `Download All` output files to your local computer.
 
 ### C. Combining your results
-12. Clean up the output files or synchronise key column names for subsequent file joining.
-13. Upload the synchronised output files and run **`Combine files`**:
-    - With **`concat`** mode: To concatenate abriTAMR outputs.
-    - With **`join`** mode: To join the sequencing summary table, CheckM2, mlst, and abriTAMR outputs.
-14. Check the merged results.
+12. Rename `.txt` files to `.tsv`:
+    - abritamr.txt --> abritamr.tsv
+    - summary_virulence.txt --> summary_virulence.tsv
+13. Run **`Combine files (concat mode)`** on all `abritamr.tsv` files to concatenate multiple species-specific AMR tables. When the concatenation is done, download the `merged.csv` file and rename as `abritamr_amr.csv`.
+14. Run **`Combine files (concat mode)`** on all `summary_virulence.tsv` files to concatenate multiple species-specific virulence tables. When the concatenation is done, download the `merged.csv` file and rename as `abritamr_virulence.csv`.
+
+15. Standardise the key ID column across all MAIN output tables (summary, CheckM2, mlst, and abritamr (AMR)).
+    - `summary.tsv`: This is OK - the key ID column is 'sequencing ID'
+    - `mlst.tsv`, `quality_report.tsv`, `abritamr_amr.csv`: Add a new column called 'sequencing ID'. ID in this column should match the ID found in 'sequencing ID' in the `summary.tsv`.
+    - **Tip:** A useful formula to keep only text before the first "_":
+    ```
+    =TEXTBEFORE(A2, "_")
+    ```
+
+16. Run **`Combine files (join mode)`** on all MAIN output tables to join all tables (KEY: "sequencing ID", HOW: "outer"). When the join is done, download the `merged.csv` file and rename as `[RunName]_final_merged.csv` (e.g., O2026-001_final_merged.csv)
+14. Check results in `[RunName]_final_merged.csv`.
+15. Record tool and database versions in `[RunName]_final_merged.csv`.
+    - Tool version of CheckM2, mlst, abriTAMR (i.e., 'checkm2_version', 'mlst_version', 'abritamr_version')
+    - Database version used for mlst and abriTAMR (i.e., 'mlst_db_version', 'amrfinderplus_db_version')
 
 
 ## Tools mentioned
