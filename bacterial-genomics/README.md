@@ -56,7 +56,7 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 7. Run **`CheckM2`** on ALL grouped assemblies (you can do this by selecting multiple groups).
 8. Run **`mlst`** on ALL grouped assemblies (you can do this by selecting multiple groups).
 9. Run **`abriTAMR`** (if the species exists in the [SPECIES] drop-down menu, run abriTAMR separately by species).
-10. (Optional) Run typing/serotyping tools on relevant grouped assemblies, e.g.:
+10. (Optional, if needed) Run typing/serotyping tools on relevant grouped assemblies, e.g.:
     - **`Kleborate`** (*Klebsiella*)
     - **`Kaptive`** (*Klebsiella*, *Acinetobacter baumannii*)
     - **`ECTyper`** (*Escherichia coli*)
@@ -66,7 +66,7 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 11. For each tool, `Download All` output files to your local computer.
 
 ### C. Combining your results per sequencing run
-This section is for combining the main output tables (summary, CheckM2, mlst, and abritamr (AMR)).
+This section is for combining the main output tables (summary TSV, CheckM2, mlst, and abritamr (AMR)).
 
 12. Rename `.txt` files to `.tsv`:
     - `abritamr.txt` --> `abritamr.tsv`
@@ -75,13 +75,15 @@ This section is for combining the main output tables (summary, CheckM2, mlst, an
 14. Run **`Combine files (MODE: concat)`** on all `summary_virulence.tsv` files to concatenate multiple species-specific virulence tables. When the concatenation is done, download the `merged.csv` file and rename as `abritamr_virulence.csv`.
 
 15. Standardise the key ID column across all main output tables:
-    - `summary.tsv`: This is OK - the key ID column is 'sequencing ID'
-    - `mlst.tsv`, `quality_report.tsv`, `abritamr_amr.csv`: Add a new column called 'sequencing ID'. ID in this column should match the ID found in 'sequencing ID' in the `summary.tsv`. A useful formula to keep only text before the first "_" (substitute A2 with the proper cell):
+    - `summary.tsv`: This is OK - the key ID column is 'sequencing_ID'
+    - `mlst.tsv`, `quality_report.tsv`, `abritamr_amr.csv`: Add a new column called 'sequencing_ID'. ID in this column should match the ID found in 'sequencing_ID' in the `summary.tsv`. A useful formula to keep only text before the first "_" (substitute B2 with the proper cell):
     ```
-    =TEXTBEFORE(A2, "_")
+    =TEXTBEFORE(B2, "_")
     ```
 
-16. Run **`Combine files (MODE: join)`** to join all tables (KEY: "sequencing ID", HOW: "outer"). When the join is done, download the `merged.csv` file and rename as `[SeqRunName]_final_merged.csv` (e.g., O2026-001_final_merged.csv)
+16. Run **`Combine files (MODE: join)`** to join all tables (KEY: "sequencing_ID", HOW: "outer"):
+    - Upload files in this order: `summary.tsv`, `quality_report.tsv`, `mlst.tsv`, `abritamr_amr.csv`. Columns in the resulting file will be arranged according to the order of uploaded files.
+    - When the join is done, download the `merged.csv` file and rename as `[SeqRunName]_final_merged.csv` (e.g., O2026-001_final_merged.csv)
 17. Check results in `[SeqRunName]_final_merged.csv`.
 18. Record tool and database versions in `[SeqRunName]_final_merged.csv`.
     - Tool version of CheckM2, mlst, abriTAMR (i.e., 'checkm2_version', 'mlst_version', 'abritamr_version')
@@ -94,7 +96,7 @@ This section is introduced for if you would like to have your data all in one fi
 20. First, upload your Master table.
 21. Then, upload your `[SeqRunName]_final_merged.csv`.
 
-Columns in the resulting will follow the order found in the first uploaded file.
+Columns in the resulting file will follow the order found in the first uploaded file.
 
 
 ## Tools mentioned
