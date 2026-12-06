@@ -10,8 +10,3 @@ Each module folder is self-contained and includes its own step-by-step instructi
 | :--- | :--- | :--- |
 | **[Introducing the CPG Portal](cpg-portal-intro)** | [CPG Portal](https://portal.cpg.unimelb.edu.au/) | A simple exercise for first-time CPG Portal users. |
 | **[Bacterial Genomics](bacterial-genomics/)** | [CPG Portal](https://portal.cpg.unimelb.edu.au/) | Downstream bacterial genomic characterisation starting from assembly FASTA files. |
-
-
-### Contributors
-
-Dr Mun Hua Tan (Bioinformatics - International Training and Research, Centre for Pathogen Genomics)

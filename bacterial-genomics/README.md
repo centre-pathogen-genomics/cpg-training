@@ -39,7 +39,7 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
     > [summary.tsv](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.tsv)
 
     > [summary.xlsx](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.xlsx)
-2. Review QC results in `summary.xlsx`.
+2. Review and assess QC results in `summary.xlsx`.
 
 ### B. Analysis on the CPG Portal
 
