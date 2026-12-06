@@ -33,9 +33,9 @@ Check out the [Introduction to CPG Portal](https://training.cpg.org.au/cpg-porta
 Follow this workflow to upload your assembled genomes, perform genome characterisation (sequence typing, serotyping, antimicrobial resistance detection), and merge all outputs into a single results table.
 
 ### Setting up and Downloading the training data
-1. Create a 
+1. On your computer, create a folder to save all your analysis data.
 
-1. For training, download the files below (right click and 'Save Link As'):
+2. For training, download the files below (right click and 'Save Link As'):
     > [assemblies.zip](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/assemblies.zip)
 
     > [summary.tsv](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.tsv)
@@ -44,15 +44,9 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 
 
 ### A. Setting up and inspecting QC in the summary file
-1. Download the training files (right click and 'Save Link As'):
-    > [assemblies.zip](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/assemblies.zip)
-
-    > [summary.tsv](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.tsv)
-
-    > [summary.xlsx](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.xlsx)
-2. Unzip the `assemblies.zip` file.
-3. Open the `summary.xlsx` file and rearrange the rows by grouping rows by species.
-4. Review and assess QC results in `summary.xlsx`.
+1. Unzip the `assemblies.zip` file.
+2. Open the `summary.xlsx` file and rearrange the rows by grouping rows by species.
+3. Review and assess QC results in `summary.xlsx`.
 
 ### B. Analysis on the CPG Portal
 
@@ -60,35 +54,35 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 - Sequencing run name and Tool name, e.g., O2026-001_mlst.
 - Species abbreviation (if input was grouped by species), e.g., O2026-001_abritamr_Abau.
 
-5. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
-6. Go to the "My Files" page and upload all the assembly FASTA files.
-7. Check the `summary.xlsx` file to identify the list of species that was sequenced (i.e., the 'kraken_top_species_call' column).
-8. Then, check the **`abriTAMR`** species list to see if the species exists in the [SPECIES] drop-down menu.
+1. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
+2. Go to the "My Files" page and upload all the assembly FASTA files.
+3. Check the `summary.xlsx` file to identify the list of species that was sequenced (i.e., the 'kraken_top_species_call' column).
+4. Then, check the **`abriTAMR`** species list to see if the species exists in the [SPECIES] drop-down menu.
     - If the species exists in the menu, group assembly files by species and give an informative name (e.g., O2026-001_Kpneumo)
     - If not, group the remaining assembly files together and give an informative name (e.g., O2026-001_Other)
-9. Run **`CheckM2`** on ALL grouped assemblies (you can do this by selecting multiple groups).
-10. Run **`mlst`** on ALL grouped assemblies (you can do this by selecting multiple groups).
-11. Run **`abriTAMR`** (if the species exists in the [SPECIES] drop-down menu, run abriTAMR separately by species).
-12. (Optional, if needed) Run typing/serotyping tools on relevant grouped assemblies, e.g.:
+5. Run **`CheckM2`** on ALL grouped assemblies (you can do this by selecting multiple groups).
+6. Run **`mlst`** on ALL grouped assemblies (you can do this by selecting multiple groups).
+7. Run **`abriTAMR`** (if the species exists in the [SPECIES] drop-down menu, run abriTAMR separately by species).
+8. (Optional, if needed) Run typing/serotyping tools on relevant grouped assemblies, e.g.:
     - **`Kleborate`** (*Klebsiella*)
     - **`Kaptive`** (*Klebsiella*, *Acinetobacter baumannii*)
     - **`ECTyper`** (*Escherichia coli*)
     - **`Salmonella Typing`** (*Salmonella*)
     - **`LisSero`** (*Listeria monocytogenes*)
     - **`meningotype`** (*Neisseria meningitidis*)
-13. For each tool, `Download All` output files to your local computer.
+9. For each tool, `Download All` output files to your local computer.
 
 ### C. Combining your results per sequencing run
 Currently, abriTAMR results exist in separate files by species. We need to combine abriTAMR output for the run. 
-14. Rename `abritamr.txt` files for each species to contain Species labels `abritamr_[Species].tsv` (e.g., `abritamr_Abau.tsv`).
+1. Rename `abritamr.txt` files for each species to contain Species labels `abritamr_[Species].tsv` (e.g., `abritamr_Abau.tsv`).
     - Note the change from `.txt` to `.tsv` in the file name.
-15. Run **`Combine files (MODE: concat)`** on all `abritamr.tsv` files to concatenate multiple species-specific AMR tables.
+2. Run **`Combine files (MODE: concat)`** on all `abritamr.tsv` files to concatenate multiple species-specific AMR tables.
     - When the concatenation is done, download the `merged.csv` file and rename as `abritamr_amr.csv`.
 
 Next, we need to combine the different analysis output tables into one file (summary TSV, CheckM2, mlst, and abritamr (AMR)).
 To do this, we need all files to have a same key ID column (let's choose 'sequencing_ID' as the key ID column)
 
-16. Standardise the key ID column across all main output tables:
+3. Standardise the key ID column across all main output tables:
     - For `summary.tsv`
         - This is OK - the key ID column is 'sequencing_ID'
     - For `mlst.tsv`, `quality_report.tsv`, `abritamr_amr.csv`
@@ -98,19 +92,19 @@ To do this, we need all files to have a same key ID column (let's choose 'sequen
     ```
     =TEXTBEFORE(B2, "_")
     ```
-17. Run **`Combine files (MODE: join)`** to join all tables
+4. Run **`Combine files (MODE: join)`** to join all tables
     - Set KEY: "sequencing_ID"
     - Set HOW: "outer"
     - Upload files in this order: (1) `summary.tsv`, (2) `quality_report.tsv`, (3) `mlst.tsv`, (4) `abritamr_amr.csv`. Columns in the resulting file will be arranged according to the order of uploaded files.
     - When the join is done, download the `merged.csv` file and rename as `[SeqRunName]_final_merged.csv` (e.g., `O2026-001_final_merged.csv`).
-18. Check results in `[SeqRunName]_final_merged.csv`.
+5. Check results in `[SeqRunName]_final_merged.csv`.
 
 ### D. Combining your final merged result with a master table (if exists)
 This section is introduced for if you would like to have your data all in one file. Ignore this section if this is your first sequencing run.
 
-20. To do this, run **`Combine files (MODE: concat)`**.
-21. First, upload your Master table.
-22. Then, upload your `[SeqRunName]_final_merged.csv`.
+1. To do this, run **`Combine files (MODE: concat)`**.
+2. First, upload your Master table.
+3. Then, upload your `[SeqRunName]_final_merged.csv`.
 
 Columns in the resulting file will follow the order found in the first uploaded file.
 
