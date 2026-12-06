@@ -79,9 +79,7 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 13. For each tool, `Download All` output files to your local computer.
 
 ### C. Combining your results per sequencing run
-This section is for combining the main output tables into one file (summary TSV, CheckM2, mlst, and abritamr (AMR)).
-
-First, we need to combine abriTAMR output for the run. Currently, the results exist in separate files by species.
+Currently, abriTAMR results exist in separate files by species. We need to combine abriTAMR output for the run. 
 14. Rename `abritamr.txt` files for each species to contain Species labels `abritamr_[Species].tsv` (e.g., `abritamr_Abau.tsv`).
     - Note the change from `.txt` to `.tsv` in the file name.
 15. Run **`Combine files (MODE: concat)`** on all `abritamr.tsv` files to concatenate multiple species-specific AMR tables.
@@ -103,17 +101,7 @@ To do this, we need all files to have a same key ID column (let's choose 'sequen
 17. Run **`Combine files (MODE: join)`** to join all tables
     - Set KEY: "sequencing_ID"
     - Set HOW: "outer"
-    - Upload files in this order:
-
-        (1) `summary.tsv`
-
-        (2) `quality_report.tsv`
-
-        (3) `mlst.tsv`
-
-        (4) `abritamr_amr.csv`.
-        
-    Columns in the resulting file will be arranged according to the order of uploaded files.
+    - Upload files in this order: (1) `summary.tsv`, (2) `quality_report.tsv`, (3) `mlst.tsv`, (4) `abritamr_amr.csv`. Columns in the resulting file will be arranged according to the order of uploaded files.
     - When the join is done, download the `merged.csv` file and rename as `[SeqRunName]_final_merged.csv` (e.g., `O2026-001_final_merged.csv`).
 18. Check results in `[SeqRunName]_final_merged.csv`.
 
