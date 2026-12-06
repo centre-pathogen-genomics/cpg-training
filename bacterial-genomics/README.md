@@ -33,9 +33,9 @@ Check out the [Introduction to CPG Portal](https://training.cpg.org.au/cpg-porta
 Follow this workflow to upload your assembled genomes, perform genome characterisation (sequence typing, serotyping, antimicrobial resistance detection), and merge all outputs into a single results table.
 
 ### Setting up and Downloading the training data
-1. On your computer, create a folder to save all your analysis data.
+1. On your computer, create a PROJECT FOLDER to save all your analysis data (e.g., O2026-001_Analysis).
 
-2. For training, download the files below (right click and 'Save Link As'):
+2. For training, download the files below and save in your PROJECT FOLDER (right click and 'Save Link As'):
     > [assemblies.zip](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/assemblies.zip)
 
     > [summary.tsv](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.tsv)
@@ -63,6 +63,7 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 5. Run **`CheckM2`** on ALL grouped assemblies (you can do this by selecting multiple groups).
 6. Run **`mlst`** on ALL grouped assemblies (you can do this by selecting multiple groups).
 7. Run **`abriTAMR`** (if the species exists in the [SPECIES] drop-down menu, run abriTAMR separately by species).
+    - Save `abritamr.txt` 
 8. (Optional, if needed) Run typing/serotyping tools on relevant grouped assemblies, e.g.:
     - **`Kleborate`** (*Klebsiella*)
     - **`Kaptive`** (*Klebsiella*, *Acinetobacter baumannii*)
@@ -70,14 +71,14 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
     - **`Salmonella Typing`** (*Salmonella*)
     - **`LisSero`** (*Listeria monocytogenes*)
     - **`meningotype`** (*Neisseria meningitidis*)
-9. For each tool, `Download All` output files to your local computer.
+9. For each tool, `Download All` output files to the PROJECT FOLDER on your local computer. This will download a zipped folder. To access the files, you will need to unzip or uncompress the folder.
 
 ### C. Combining your results per sequencing run
-Currently, abriTAMR results exist in separate files by species. We need to combine abriTAMR output for the run. 
-1. Rename `abritamr.txt` files for each species to contain Species labels `abritamr_[Species].tsv` (e.g., `abritamr_Abau.tsv`).
+Currently, abriTAMR results exist in separate files by species. We need to combine abriTAMR output for the run.
+1. In your PROJECT FOLDER, in each of your abriTAMR downloaded files, rename `abritamr.txt` files for each species to contain Species labels `abritamr_[Species].tsv` (e.g., `abritamr_Abau.tsv`).
     - Note the change from `.txt` to `.tsv` in the file name.
 2. Run **`Combine files (MODE: concat)`** on all `abritamr.tsv` files to concatenate multiple species-specific AMR tables.
-    - When the concatenation is done, download the `merged.csv` file and rename as `abritamr_amr.csv`.
+    - When the concatenation is done, download the `merged.csv` file to your PROJECT FOLDER and rename as `abritamr_amr.csv`.
 
 Next, we need to combine the different analysis output tables into one file (summary TSV, CheckM2, mlst, and abritamr (AMR)).
 To do this, we need all files to have a same key ID column (let's choose 'sequencing_ID' as the key ID column)
@@ -96,7 +97,7 @@ To do this, we need all files to have a same key ID column (let's choose 'sequen
     - Set KEY: "sequencing_ID"
     - Set HOW: "outer"
     - Upload files in this order: (1) `summary.tsv`, (2) `quality_report.tsv`, (3) `mlst.tsv`, (4) `abritamr_amr.csv`. Columns in the resulting file will be arranged according to the order of uploaded files.
-    - When the join is done, download the `merged.csv` file and rename as `[SeqRunName]_final_merged.csv` (e.g., `O2026-001_final_merged.csv`).
+    - When the join is done, download the `merged.csv` file to your PROJECT FOLDER and rename as `[SeqRunName]_final_merged.csv` (e.g., `O2026-001_final_merged.csv`).
 5. Check results in `[SeqRunName]_final_merged.csv`.
 
 ### D. Combining your final merged result with a master table (if exists)
