@@ -32,26 +32,38 @@ Check out the [Introduction to CPG Portal](https://training.cpg.org.au/cpg-porta
 
 Follow this workflow to upload your assembled genomes, perform genome characterisation (sequence typing, serotyping, antimicrobial resistance detection), and merge all outputs into a single results table.
 
-### A. Inspecting QC in the summary file
+### Setting up and Downloading the training data
+1. Create a 
+
+1. For training, download the files below (right click and 'Save Link As'):
+    > [assemblies.zip](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/assemblies.zip)
+
+    > [summary.tsv](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.tsv)
+
+    > [summary.xlsx](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.xlsx)
+
+
+### A. Setting up and inspecting QC in the summary file
 1. Download the training files (right click and 'Save Link As'):
     > [assemblies.zip](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/assemblies.zip)
 
     > [summary.tsv](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.tsv)
 
     > [summary.xlsx](https://raw.githubusercontent.com/centre-pathogen-genomics/cpg-training-bioinformatics/main/bacterial-genomics/data/summary.xlsx)
-2. Open the `summary.xlsx` file and rearrange the rows by grouping rows by species.
-3. Review and assess QC results in `summary.xlsx`.
+2. Unzip the `assemblies.zip` file.
+3. Open the `summary.xlsx` file and rearrange the rows by grouping rows by species.
+4. Review and assess QC results in `summary.xlsx`.
 
 ### B. Analysis on the CPG Portal
 
 **Recommended:** Enter a descriptive [RUN NAME] when submitting a job. I suggest including the following:
-- Sequencing run name and Tool name, e.g., O2026-001_mlst
-- Species abbreviation (if input was grouped by species), e.g., O2026-001_abritamr_Abau
+- Sequencing run name and Tool name, e.g., O2026-001_mlst.
+- Species abbreviation (if input was grouped by species), e.g., O2026-001_abritamr_Abau.
 
-4. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
+5. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
 6. Go to the "My Files" page and upload all the assembly FASTA files.
-7. Check the `summary.xlsx` file to identify the list of species that was sequenced, i.e., the 'kraken_top_species_call' column).
-8. Then check the **`abriTAMR`** species list to see if the species exists in the [SPECIES] drop-down menu.
+7. Check the `summary.xlsx` file to identify the list of species that was sequenced (i.e., the 'kraken_top_species_call' column).
+8. Then, check the **`abriTAMR`** species list to see if the species exists in the [SPECIES] drop-down menu.
     - If the species exists in the menu, group assembly files by species and give an informative name (e.g., O2026-001_Kpneumo)
     - If not, group the remaining assembly files together and give an informative name (e.g., O2026-001_Other)
 9. Run **`CheckM2`** on ALL grouped assemblies (you can do this by selecting multiple groups).
@@ -91,7 +103,17 @@ To do this, we need all files to have a same key ID column (let's choose 'sequen
 17. Run **`Combine files (MODE: join)`** to join all tables
     - Set KEY: "sequencing_ID"
     - Set HOW: "outer"
-    - Upload files in this order: `summary.tsv`, `quality_report.tsv`, `mlst.tsv`, `abritamr_amr.csv`. Columns in the resulting file will be arranged according to the order of uploaded files.
+    - Upload files in this order:
+
+        (1) `summary.tsv`
+
+        (2) `quality_report.tsv`
+
+        (3) `mlst.tsv`
+
+        (4) `abritamr_amr.csv`.
+        
+    Columns in the resulting file will be arranged according to the order of uploaded files.
     - When the join is done, download the `merged.csv` file and rename as `[SeqRunName]_final_merged.csv` (e.g., `O2026-001_final_merged.csv`).
 18. Check results in `[SeqRunName]_final_merged.csv`.
 
