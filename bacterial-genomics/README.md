@@ -73,42 +73,6 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
     - **`meningotype`** (*Neisseria meningitidis*)
 9. For each tool, `Download All` output files to the PROJECT FOLDER on your local computer. This will download a zipped folder. To access the files, you will need to unzip or uncompress the folder.
 
-### C. Combining your results per sequencing run
-Currently, abriTAMR results exist in separate files by species. We need to combine abriTAMR output for the run.
-1. In your PROJECT FOLDER, in each of your abriTAMR downloaded files, rename `abritamr.txt` files for each species to contain Species labels `abritamr_[Species].tsv` (e.g., `abritamr_Abau.tsv`).
-    - Note the change from `.txt` to `.tsv` in the file name.
-2. Run **`Combine files (MODE: concat)`** on all `abritamr.tsv` files to concatenate multiple species-specific AMR tables.
-    - When the concatenation is done, download the `merged.csv` file to your PROJECT FOLDER and rename as `abritamr_amr.csv`.
-
-Next, we need to combine the different analysis output tables into one file (summary TSV, CheckM2, mlst, and abritamr (AMR)).
-To do this, we need all files to have a same key ID column (let's choose 'sequencing_ID' as the key ID column)
-
-3. Standardise the key ID column across all main output tables:
-    - For `summary.tsv`
-        - This is OK - the key ID column is 'sequencing_ID'
-    - For `mlst.tsv`, `quality_report.tsv`, `abritamr_amr.csv`
-        - In each file, add a new column and name it 'sequencing_ID'.
-        - The ID in this column should match the ID found in 'sequencing_ID' in the `summary.tsv` file.
-        - A useful formula to keep only text before the first "_" (substitute B2 with the proper cell):
-    ```
-    =TEXTBEFORE(B2, "_")
-    ```
-4. Run **`Combine files (MODE: join)`** to join all tables
-    - Set KEY: "sequencing_ID"
-    - Set HOW: "outer"
-    - Upload files in this order: (1) `summary.tsv`, (2) `quality_report.tsv`, (3) `mlst.tsv`, (4) `abritamr_amr.csv`. Columns in the resulting file will be arranged according to the order of uploaded files.
-    - When the join is done, download the `merged.csv` file to your PROJECT FOLDER and rename as `[SeqRunName]_final_merged.csv` (e.g., `O2026-001_final_merged.csv`).
-5. Check results in `[SeqRunName]_final_merged.csv`.
-
-### D. Combining your final merged result with a master table (if exists)
-This section is introduced for if you would like to have your data all in one file. Ignore this section if this is your first sequencing run.
-
-1. To do this, run **`Combine files (MODE: concat)`**.
-2. First, upload your Master table.
-3. Then, upload your `[SeqRunName]_final_merged.csv`.
-
-Columns in the resulting file will follow the order found in the first uploaded file.
-
 
 ## Tools mentioned
 - [CheckM2](https://github.com/chklovski/CheckM2)
