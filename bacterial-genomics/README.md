@@ -78,7 +78,7 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 
 Currently, abriTAMR results exist in separate files by species. We need to combine abriTAMR output for the run.
 
-1. In the "My Runs" page, for every abriTAMR run:
+1. In the "My Runs" page, for every abriTAMR run (! perform the steps in the order below per abriTAMR run):
 - Save the `abritamr.txt` file using the [Save to My Files] button.
 - Rename each `abritamr.txt` file so that it has a unique name (e.g., 'abritamr_Abau_O2026-001.txt')
 > ⚠️ **Caution:** Currently, if you delete a file from the "My Files" page, it will also delete the file from the Run itself.
