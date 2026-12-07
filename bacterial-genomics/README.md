@@ -81,7 +81,7 @@ Currently, abriTAMR results exist in separate files by species. We need to combi
 1. In the "My Runs" page, for every abriTAMR run:
 - Save the `abritamr.txt` file using the [Save to My Files] button.
 - Rename each `abritamr.txt` file so that it has a unique name (e.g., 'abritamr_Abau_O2026-001.txt')
-    > ⚠️ **Caution:** Currently, if you delete a file from the "My Files" page, it will also delete the file from the Run itself.
+> ⚠️ **Caution:** Currently, if you delete a file from the "My Files" page, it will also delete the file from the Run itself.
 2. Run **`Combine files (MODE: concat)`** on all the renamed abriTAMR files to concatenate multiple species-specific AMR tables.
 3. This should produce one file called `merged.csv` that now contains AMR results for all analysed samples.
 
