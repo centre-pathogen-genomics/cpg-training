@@ -98,12 +98,12 @@ We will now need to combine these four tables into one.
 1. Create a new Excel file and name it `[SeqRunName]_[SeqRunDate]_QC_Analysis.xlsx` (e.g., 'O2026-001_04122026_QC_Analysis.xlsx').
 2. If you have not downloaded these files, download the `quality_check.tsv` (CheckM2), `mlst.tsv` (mlst), and `merged.csv` (combined abriTAMR) files to the PROJECT FOLDER on your computer.
 3. For each of these files (`summary.xlsx`, `quality_check.tsv`, `mlst.tsv`, `merged.csv`):
-- Open the file.
-- Sort the table based on the column containing the isolate IDs. Doing this, we should be able to achieve the same order of isolate IDs across different tables.
-- Copy the sorted table into the [SeqRunName]_[SeqRunDate]_QC_Analysis.xlsx file, placing it immediately to the right of the existing data.
+    - Open the file.
+    - Sort the table based on the column containing the isolate IDs. Doing this, we should be able to achieve the same order of isolate IDs across different tables.
+    - Copy the sorted table into the `[SeqRunName]_[SeqRunDate]_QC_Analysis.xlsx` file, placing it immediately to the right of the existing data.
 > This means the columns in the final file exists in the following left-to-right order:
 > QC columns → CheckM2 columns → mlst columns → abriTAMR columns.
-- Check that the order of sample IDs match the current IDs in the 'sequencing_ID' column in the `[SeqRunName]_[SeqRunDate]_QC_Analysis.xlsx` file.
+    - Check that the order of sample IDs match the current IDs in the 'sequencing_ID' column in the `[SeqRunName]_[SeqRunDate]_QC_Analysis.xlsx` file.
 
 Once you have done this for all files, the full QC and Analysis results are now all in ONE file and ready to be assessed.
 
