@@ -104,6 +104,7 @@ We will now need to combine these four tables into one.
 > This means the columns in the final file exists in the following left-to-right order:
 > QC columns → CheckM2 columns → mlst columns → abriTAMR columns.
     - Check that the order of sample IDs match the current IDs in the 'sequencing_ID' column in the `[SeqRunName]_[SeqRunDate]_QC_Analysis.xlsx` file.
+        - **Tip:** Hide columns when you need to view/compare two columns side by side.
 
 Once you have done this for all files, the full QC and Analysis results are now all in ONE file and ready to be assessed.
 
