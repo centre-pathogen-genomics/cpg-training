@@ -93,7 +93,7 @@ For each sequencing run, you should now have:
 
 We will now need to combine these four tables into one.
 
-1. Make a copy of your `summary.xlsx` file and name it `[SeqRunName]_[SeqRunDate]_QC_Analysis.xlsx` (e.g., O2026-001_04122026_QC_Analysis.xlsx).
+1. Make a copy of your `summary.xlsx` file and name it `[SeqRunName]_[SeqRunDate]_QC_Analysis.xlsx` (e.g., 'O2026-001_04122026_QC_Analysis.xlsx').
 2. If you have not downloaded these files, download the `quality_check.tsv` (CheckM2), `mlst.tsv` (mlst), and `merged.csv` (combined abriTAMR) files to the PROJECT FOLDER on your computer.
 3. For each of these files:
     - Open the file.
