@@ -78,11 +78,12 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 
 Currently, abriTAMR results exist in separate files by species. We need to combine abriTAMR output for the run.
 
-1. In the "My Runs" page, go to every abriTAMR run and save the `abritamr.txt` file using the [Save to My Files] button. Saved files appear in the "My Files" page.
-> ⚠️ **Caution:** Currently, if you delete a file from the "My Files" page, it will also delete the file from the Run itself.
-2. Go to the "My Files" page and rename each `abritamr.txt` file so that they have unique names (e.g., 'abritamr_Abau.txt').
-3. Run **`Combine files (MODE: concat)`** on all the renamed abriTAMR files to concatenate multiple species-specific AMR tables.
-4. This should produce one file called `merged.csv` that now contains AMR results for all analysed samples.
+1. In the "My Runs" page, for every abriTAMR run:
+- Save the `abritamr.txt` file using the [Save to My Files] button.
+- Rename each `abritamr.txt` file so that it has a unique name (e.g., 'abritamr_Abau_O2026-001.txt')
+    > ⚠️ **Caution:** Currently, if you delete a file from the "My Files" page, it will also delete the file from the Run itself.
+2. Run **`Combine files (MODE: concat)`** on all the renamed abriTAMR files to concatenate multiple species-specific AMR tables.
+3. This should produce one file called `merged.csv` that now contains AMR results for all analysed samples.
 
 ### D. Combining output files from the ONT QC pipeline, CheckM2, mlst, and abriTAMR
 
