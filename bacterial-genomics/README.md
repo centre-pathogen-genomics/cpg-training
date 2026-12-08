@@ -107,8 +107,8 @@ We will now need to combine these four tables into one.
     - **CHECK** that the order of sample IDs match the current IDs in the 'sequencing_ID' column in the `[SeqRunName]_[SeqRunDate]_QC_Analysis.xlsx` file.
         - **Tip:** Hide columns when you need to view/compare two columns side by side.
 4. There are many AMR-related columns. Re-organise the columns to prioritise information relevant to your surveillance objectives. Move the columns of interest to the front for easier access and review.
-    - For example, if conducting CPO surveillance, bring the Carbapenemase-related columns (which may include 1-3 columns) to the front.
-    
+    - For example, if conducting CPO surveillance, bring the Carbapenemase-related columns (which may include multiple columns) to the front.
+
 Once you have done this for all files, the full QC and Analysis results are now all in ONE file and ready to be assessed.
 
 
