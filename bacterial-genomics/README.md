@@ -53,8 +53,8 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 ### B. Analysis on the CPG Portal
 
 **Recommended:** Enter a descriptive [RUN NAME] when submitting a job. I suggest including the following:
-- Sequencing run name and Tool name, e.g., O2026-001_mlst.
-- Species abbreviation (if input was grouped by species), e.g., O2026-001_abritamr_Abau.
+- Sequencing run name and Tool name, e.g., 'O2026-001_mlst'.
+- Species abbreviation (if input was grouped by species), e.g., 'O2026-001_abritamr_Abau'.
 
 1. Log in to the [CPG Portal](https://portal.cpg.unimelb.edu.au/).
 2. Go to the "My Files" page and upload all the assembly FASTA files.
@@ -62,10 +62,10 @@ Follow this workflow to upload your assembled genomes, perform genome characteri
 4. Then, check the **`abriTAMR`** species list to see if the species exists in the [SPECIES] drop-down menu.
     - If the species exists in the menu, group assembly files by species and give an informative name (e.g., 'O2026-001_Kpneumo')
     - If not, group the remaining assembly files together and give an informative name (e.g., 'O2026-001_Other')
-5. Run **`CheckM2`** on ALL grouped assemblies (you can do this by selecting multiple groups).
-6. Run **`mlst`** on ALL grouped assemblies (you can do this by selecting multiple groups).
-7. Run **`abriTAMR`** (if the species exists in the [SPECIES] drop-down menu, run abriTAMR separately by species).
-8. (Optional, if needed) Run typing/serotyping tools on relevant grouped assemblies, e.g.:
+5. Go to TOOL: **`CheckM2`** and run on ALL grouped assemblies (you can do this by selecting multiple groups).
+6. Go to TOOL: **`mlst`** and run on ALL grouped assemblies (you can do this by selecting multiple groups).
+7. Go to TOOL: **`abriTAMR`** and run on species-specific grouped assemblies (if the species exists in the [SPECIES] drop-down menu, run abriTAMR separately by species).
+8. (Optional, if needed) Run typing/serotyping TOOLS on relevant grouped assemblies, e.g.:
     - **`Kleborate`** (*Klebsiella*)
     - **`Kaptive`** (*Klebsiella*, *Acinetobacter baumannii*)
     - **`ECTyper`** (*Escherichia coli*)
@@ -81,7 +81,7 @@ Currently, abriTAMR results exist in separate files by species. We need to combi
 1. In the "My Runs" page, for every abriTAMR run:
 - Save the `abritamr.txt` file using the [Save to My Files] button.
 - Rename each `abritamr.txt` file so that it has a unique name (e.g., 'abritamr_Abau_O2026-001.txt')
-2. Run **`Combine files (MODE: concat)`** on all the renamed abriTAMR files to concatenate multiple species-specific AMR tables.
+2. Go to TOOL: **`Combine files (MODE: concat)`** and run on all the renamed abriTAMR files to concatenate multiple species-specific AMR tables.
 3. This should produce one file called `merged.csv` that now contains AMR results for all analysed samples.
 4. Download `merged.csv` to your ANALYSIS FOLDER and rename it `abritamr.csv`.
 
